@@ -94,8 +94,8 @@ detection:
         Image|contains:
             - 'C:\Program Files\PowerShell\7\'
             - 'C:\Program Files\PowerShell\7-preview\'
-            - 'C:\Program Files\WindowsApps\Microsoft.PowerShellPreview'
-            - '\AppData\Local\Microsoft\WindowsApps\Microsoft.PowerShellPreview' # pwsh installed from Microsoft Store
+            - 'C:\Program Files\WindowsApps\Microsoft.PowerShell'
+            - '\AppData\Local\Microsoft\WindowsApps\Microsoft.PowerShell' # pwsh installed from Microsoft Store
         Image|endswith: '\pwsh.exe'
     filter_main_wsl_programfiles:
         Image|startswith:
