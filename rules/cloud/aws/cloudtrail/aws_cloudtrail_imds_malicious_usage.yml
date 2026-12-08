@@ -17,6 +17,8 @@ tags:
     - attack.stealth
     - attack.t1078
     - attack.t1078.002
+    - vigilant.alerting.initial_access
+    - vigilant.alerting.passthrough
 logsource:
     product: aws
     service: cloudtrail
