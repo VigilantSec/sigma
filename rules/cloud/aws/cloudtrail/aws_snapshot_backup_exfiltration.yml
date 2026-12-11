@@ -10,6 +10,7 @@ modified: 2021-08-19
 tags:
     - attack.exfiltration
     - attack.t1537
+    - vigilant.disabled
 logsource:
     product: aws
     service: cloudtrail
